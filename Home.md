@@ -1,1 +1,1 @@
-* [My Toolkit](https://github.com/dortegat/my_personal_web_prj/wiki/My-tool-kit)
+* [My Toolkit](https://github.com/dortegat/my_personal_web_prj/wiki/My-Toolkit)
