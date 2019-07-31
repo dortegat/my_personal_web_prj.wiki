@@ -1,1 +1,1 @@
-# Notepad++
+* [Notepad++](https://notepad-plus-plus.org/): Editor de texto.
