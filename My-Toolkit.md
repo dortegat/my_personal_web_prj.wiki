@@ -1,12 +1,13 @@
 ### Código abierto
-* [Notepad++](https://notepad-plus-plus.org/): is a free source code editor
 * [7z](https://www.7-zip.org/download.html): is a file archiver with a high compression ratio
+* [ClipGrab](https://clipgrab.de/es): es un software de descarga y conversión de contenidos de YouTube, Vimeo, Dailymotion y muchos sitios más de video online
 * Greenshot
+* [Notepad++](https://notepad-plus-plus.org/): is a free source code editor
 * [Programa de aplicaciones geodésicas](ftp://ftp.geodesia.ign.es/utilidades/PAG/)
 * [QGIS](https://www.qgis.org/es/site/forusers/download.html): Sistema de Información Geográfica libre y de código abierto
-* [Zotero](https://www.zotero.org/download/): Zotero is a free, easy-to-use tool to help you collect, organize, cite, and share research
-* VLC: Reproductor de medios
 * [SpaceSniffer](http://www.uderzo.it/main_products/space_sniffer/download.html): is a freeWare (donations are welcome) and portable tool application that lets you understand how folders and files are structured on your disks
+* VLC: Reproductor de medios
+* [Zotero](https://www.zotero.org/download/): Zotero is a free, easy-to-use tool to help you collect, organize, cite, and share research
 ***
 ### Software comercial gratuito
 * [Chrome](https://www.google.com/chrome/?brand=CHBD&gclid=Cj0KCQjwv8nqBRDGARIsAHfR9wAIT4ICSr82MZAm_ULYrAeaFpS5APC2fnVnj_7uRBP8-3Q9hUYj90waAh6cEALw_wcB&gclsrc=aw.ds): Navegador Web
@@ -15,7 +16,6 @@
 * Dropbox
 * [Google Earth](https://www.google.com/intl/es/earth/download/gep/agree.html)
 * [XnView](https://www.xnview.com/en/xnviewmp/#downloads): photo viewer, image resizer, batch image converter and more
-
 ***
 ### Sofware comercial de pago
 * Microsoft Office
