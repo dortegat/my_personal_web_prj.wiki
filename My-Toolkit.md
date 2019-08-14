@@ -23,6 +23,11 @@
 * Acrobat Proffesional
 * GlobalMapper
 
+
+### Outside tips
+Loom
+Skype
+Slack
 Pencil
 Gimp o IconFx
 Java para descargar productos IGN
