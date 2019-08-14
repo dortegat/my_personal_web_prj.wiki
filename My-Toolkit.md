@@ -2,6 +2,7 @@
 * [7z](https://www.7-zip.org/download.html): is a file archiver with a high compression ratio
 * [ClipGrab](https://clipgrab.de/es): es un software de descarga y conversión de contenidos de YouTube, Vimeo, Dailymotion y muchos sitios más de video online
 * Greenshot
+* [FreeFileSync](https://freefilesync.org/): is a free open source data backup software which helps you compare and synchronize files and folders on Windows, macOS, and Linux
 * [Notepad++](https://notepad-plus-plus.org/): is a free source code editor
 * [Programa de aplicaciones geodésicas](ftp://ftp.geodesia.ign.es/utilidades/PAG/)
 * [QGIS](https://www.qgis.org/es/site/forusers/download.html): Sistema de Información Geográfica libre y de código abierto
