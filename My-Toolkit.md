@@ -11,11 +11,12 @@
 * [Zotero](https://www.zotero.org/download/): Zotero is a free, easy-to-use tool to help you collect, organize, cite, and share research
 ***
 ### Software comercial gratuito
-* [Chrome](https://www.google.com/chrome/?brand=CHBD&gclid=Cj0KCQjwv8nqBRDGARIsAHfR9wAIT4ICSr82MZAm_ULYrAeaFpS5APC2fnVnj_7uRBP8-3Q9hUYj90waAh6cEALw_wcB&gclsrc=aw.ds): Navegador Web
 * [Adobe Reader DC](https://get.adobe.com/es/reader/): Lector pdf
+* [Chrome](https://www.google.com/chrome/?brand=CHBD&gclid=Cj0KCQjwv8nqBRDGARIsAHfR9wAIT4ICSr82MZAm_ULYrAeaFpS5APC2fnVnj_7uRBP8-3Q9hUYj90waAh6cEALw_wcB&gclsrc=aw.ds): Navegador Web
 * [FoxitReader](https://www.foxitsoftware.com/pdf-reader/): Lector pdf
 * Dropbox
 * [Google Earth](https://www.google.com/intl/es/earth/download/gep/agree.html)
+* [VMware Workstation Player](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0|PLAYER-1417|product_downloads): Permite ejecutar un segundo sistema operativo aislado en un mismo PC
 * [XnView](https://www.xnview.com/en/xnviewmp/#downloads): photo viewer, image resizer, batch image converter and more
 ***
 ### Sofware comercial de pago
