@@ -19,17 +19,19 @@
 * [VMware Workstation Player](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0|PLAYER-1417|product_downloads): Permite ejecutar un segundo sistema operativo aislado en un mismo PC
 * [XnView](https://www.xnview.com/en/xnviewmp/#downloads): photo viewer, image resizer, batch image converter and more
 ***
-### Sofware comercial de pago
-* Microsoft Office
+### Extensiones para Chrome
+Loom
+***
+### Software comercial de pago
 * Acrobat Proffesional
 * GlobalMapper
-
-
+* Microsoft Office
+***
 ### Outside tips
-Loom
-Skype
-Slack
-Pencil
+Editor de brackets: http://brackets.io/
 Gimp o IconFx
 Java para descargar productos IGN
-Editor de brackets: http://brackets.io/
+Loom
+Pencil
+Skype
+Slack
