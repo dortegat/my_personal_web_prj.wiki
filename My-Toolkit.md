@@ -1,6 +1,7 @@
 ### Código abierto
 * [7z](https://www.7-zip.org/download.html): is a file archiver with a high compression ratio
 * [ClipGrab](https://clipgrab.de/es): es un software de descarga y conversión de contenidos de YouTube, Vimeo, Dailymotion y muchos sitios más de video online
+* [Glogg](http://glogg.bonnefon.org/download.html): glogg is a multi-platform GUI application to browse and search through long or complex log files. It is designed with programmers and system administrators in mind.
 * [Greenshot](https://getgreenshot.org/): a free screenshot tool optimized for productivity
 * [FreeFileSync](https://freefilesync.org/): is a free open source data backup software which helps you compare and synchronize files and folders on Windows, macOS, and Linux
 * [Notepad++](https://notepad-plus-plus.org/): is a free source code editor
